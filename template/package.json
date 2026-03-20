@@ -1,0 +1,26 @@
+{
+  "name": "templete",
+  "version": "1.0.0",
+  "description": "solana template",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@solana-mobile/mobile-wallet-adapter-protocol-web3js": "^2.2.6",
+    "@solana/kit": "^6.5.0",
+    "expo": "~54.0.23",
+    "react": "19.1.0",
+    "react-native": "0.81.4"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "typescript": "~5.9.2"
+  }
+}
