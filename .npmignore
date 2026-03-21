@@ -1,0 +1,12 @@
+# Never ship any node_modules
+**/node_modules/
+
+# Never ship generated/test app directories
+solana-kit/
+test-app/
+
+# Lock files in sub-directories are not needed by consumers
+template/package-lock.json
+
+# Dev artifacts
+*.tgz

@@ -1,6 +1,6 @@
 {
   "name": "create-solana-mobile-app",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Scaffold Expo + Solana Mobile starter apps with Mobile Wallet Adapter support",
   "main": "index.js",
   "bin": {
