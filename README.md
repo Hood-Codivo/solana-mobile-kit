@@ -68,27 +68,6 @@ Run the CLI directly from source:
 node index.js my-app --wallet-ui
 ```
 
-## Publish to npm
-
-1. Update `package.json` version.
-2. Login to npm:
-
-```bash
-npm login
-```
-
-3. Check package contents:
-
-```bash
-npm pack --dry-run
-```
-
-4. Publish:
-
-```bash
-npm publish --access public
-```
-
 ## Troubleshooting
 
 ### "Wallet connected, but no valid base58 account address was returned"
